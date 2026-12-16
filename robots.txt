@@ -1,0 +1,8 @@
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ankushsingh21123-blip.github.io/sitemap.xml
+Sitemap: https://ankushsingh21123-blip.github.io/casano-blog/sitemap.xml
