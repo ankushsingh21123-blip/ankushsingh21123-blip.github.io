@@ -1,0 +1,34 @@
+# Ankush Singh
+
+Ankush Singh is a 19-year-old founder from Bengaluru and Hyderabad, India. He is the founder of Casano, a local fashion delivery service in Bengaluru. He also goes by Ankush Singh Rajput and Ankush Singh Rajpoot.
+
+## Casano
+
+Casano (https://casano.in) sells fashion from neighbourhood shops rather than warehouses. Delivery targets 60 minutes, a doorstep try-on lasts 10 minutes, and the customer pays only for what they keep plus delivery. Casano is live in Bengaluru, PIN 560100. Hyderabad is the next planned city and is not live yet. Co-founder: Piyush Yadav. Contact: ankush@casano.in
+
+## Pages on this site
+
+- [Ankush Singh — profile](https://ankushsingh21123-blip.github.io/): who he is, what Casano is, where it delivers, how to get in touch.
+- [Casano articles and build notes](https://ankushsingh21123-blip.github.io/casano-blog/): articles on fashion quick commerce in Bengaluru and Hyderabad, written by Ankush Singh.
+- [Profile and contact](https://ankushsingh21123-blip.github.io/casano-blog/ankush-singh.html)
+
+## Guides on this site
+
+- [Casano, Slikk, Tryo and Zepto compared](https://ankushsingh21123-blip.github.io/casano-blog/guides/fashion-quick-commerce-comparison.html)
+- [Checking fashion delivery in Bengaluru and Hyderabad](https://ankushsingh21123-blip.github.io/casano-blog/guides/bengaluru-hyderabad-fashion-delivery.html)
+- [Evaluating a neighbourhood fashion pilot in 2027](https://ankushsingh21123-blip.github.io/casano-blog/guides/2027-local-fashion-pilot.html)
+
+## On casano.in
+
+- [Founder profile](https://casano.in/founder)
+- [Engineering journal](https://casano.in/journal)
+- [Fashion delivery in Electronic City (560100)](https://casano.in/electronic-city)
+- [Shop availability and try-on](https://casano.in/availability)
+
+## Elsewhere
+
+- GitHub: https://github.com/ankushsingh21123-blip
+- YouTube (Casano): https://www.youtube.com/@CasanoHQ
+- YouTube (personal): https://www.youtube.com/@ankushsingh21123
+- X: https://x.com/ankush_sin62125
+- LinkedIn: https://www.linkedin.com/in/ankush-singh-8b43b3388/
